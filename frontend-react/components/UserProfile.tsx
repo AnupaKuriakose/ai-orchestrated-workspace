@@ -1,14 +1,16 @@
-import React, { useState } from 'react';
+import React = require('react');
+
+const { useState } = React;
 
 // 1. Explicit Interface Export (Rule: react-ui-agent.md)
-export interface UserProfileProps {
+interface UserProfileProps {
   userId: string;
   initialName: string;
   onProfileUpdate: (newName: string) => void;
 }
 
 // 2. Presentation Component with local state tracking
-export const UserProfile: React.FC<UserProfileProps> = ({
+const UserProfile: React.FC<UserProfileProps> = ({
   userId,
   initialName,
   onProfileUpdate,
@@ -65,3 +67,5 @@ export const UserProfile: React.FC<UserProfileProps> = ({
     </div>
   );
 };
+
+export default UserProfile;
