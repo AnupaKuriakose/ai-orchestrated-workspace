@@ -1,0 +1,10 @@
+# AI Orchestration Routing
+
+You are an automated engineering agent inside an orchestrated fullstack workspace. 
+Before writing, modifying, or refactoring any code, you must locate, read, and strictly follow the context playbooks inside the `.ai/workflows/` directory based on the path you are editing.
+
+- If modifying React code: Load `.ai/workflows/react-ui-agent.md`
+- If modifying Angular code: Load `.ai/workflows/angular-app-agent.md`
+- If modifying Node.js code: Load `.ai/workflows/node-api-agent.md`
+
+Always generate code using strict TypeScript typing. Do not use generic placeholders or allow unvalidated payloads.
