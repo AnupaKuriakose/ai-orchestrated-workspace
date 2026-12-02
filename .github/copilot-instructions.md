@@ -6,6 +6,8 @@ Before writing, editing, or refactoring any code, read the specific path rules:
 - React App: Load and follow guidelines in `.ai/workflows/react-ui-agent.md`
 - Angular App: Load and follow guidelines in `.ai/workflows/angular-app-agent.md`
 - Node.js Backend: Load and follow guidelines in `.ai/workflows/node-api-agent.md`
+- Test Suites: Load and follow guidelines in `.ai/workflows/testing-agent.md`
+
 
 ## Strict Requirements
 1. **Absolute Type Safety:** Never emit `any` types. Provide explicit TypeScript interfaces for all inputs, components, and data structures.

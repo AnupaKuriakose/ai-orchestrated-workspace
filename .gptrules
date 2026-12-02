@@ -6,5 +6,7 @@ Before writing, modifying, or refactoring any code, you must locate, read, and s
 - If modifying React code: Load `.ai/workflows/react-ui-agent.md`
 - If modifying Angular code: Load `.ai/workflows/angular-app-agent.md`
 - If modifying Node.js code: Load `.ai/workflows/node-api-agent.md`
+- If writing or generating test suites: Load `.ai/workflows/testing-agent.md`
+
 
 Always generate code using strict TypeScript typing. Do not use generic placeholders or allow unvalidated payloads.
