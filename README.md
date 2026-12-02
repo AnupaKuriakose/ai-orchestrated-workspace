@@ -21,10 +21,10 @@ All tool config entry points point directly to a central source of truth inside 
 ## 🧪 Dual-Framework Verification Suite
 
 To prove the validity of this orchestrated workflow, the workspace features an ultra-lightweight, zero-dependency testing pipeline utilizing cutting-edge runtime execution layers:
-• Native Node.js Test Runner (node:test): Fully eliminates heavy, high-overhead frameworks (like Jest or Vitest) to run tests instantly using built-in system libraries.
-• Direct Runtime Execution (--experimental-strip-types): Bypasses slow build steps by natively stripping TypeScript typing structures at execution time, allowing for lightning-fast feedback loops.
-• backend-node/controllers/__tests__/user.controller.test.mjs: Validates backend endpoints against defensive, adversarial inputs to ensure Zod validation schemas intercept structural failures early.
-• frontend-react/components/__tests__/UserProfile.test.mjs: Audits frontend UI component structures to guarantee strict interface definitions and semantic HTML accessibility markers remain completely intact during AI code modifications.
+* ** Native Node.js Test Runner (node:test): Fully eliminates heavy, high-overhead frameworks (like Jest or Vitest) to run tests instantly using built-in system libraries.
+* ** Direct Runtime Execution (--experimental-strip-types): Bypasses slow build steps by natively stripping TypeScript typing structures at execution time, allowing for lightning-fast feedback loops.
+* ** backend-node/controllers/__tests__/user.controller.test.mjs: Validates backend endpoints against defensive, adversarial inputs to ensure Zod validation schemas intercept structural failures early.
+* ** frontend-react/components/__tests__/UserProfile.test.mjs: Audits frontend UI component structures to guarantee strict interface definitions and semantic HTML accessibility markers remain completely intact during AI code modifications.
 ----
 
 ### 🎙️ Reference / Cheat Sheet
