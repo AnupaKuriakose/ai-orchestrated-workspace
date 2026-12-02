@@ -18,6 +18,16 @@ All tool config entry points point directly to a central source of truth inside 
 
 ---
 
+## 🧪 Dual-Framework Verification Suite
+
+To prove the validity of this orchestrated workflow, the workspace features an ultra-lightweight, zero-dependency testing pipeline utilizing cutting-edge runtime execution layers:
+• Native Node.js Test Runner (node:test): Fully eliminates heavy, high-overhead frameworks (like Jest or Vitest) to run tests instantly using built-in system libraries.
+• Direct Runtime Execution (--experimental-strip-types): Bypasses slow build steps by natively stripping TypeScript typing structures at execution time, allowing for lightning-fast feedback loops.
+• backend-node/controllers/__tests__/user.controller.test.mjs: Validates backend endpoints against defensive, adversarial inputs to ensure Zod validation schemas intercept structural failures early.
+• frontend-react/components/__tests__/UserProfile.test.mjs: Audits frontend UI component structures to guarantee strict interface definitions and semantic HTML accessibility markers remain completely intact during AI code modifications.
+----
+
 ### 🎙️ Reference / Cheat Sheet
 **Why did I build this repository?**
-To prove that production-grade code speed doesn't come from typing prompts into a browser—it comes from building cross-engine context guardrails. By engineering files like `.clauderules`, `.gptrules`, and `.geminirules` to reference a single set of team guidelines, I've created an architecture-agnostic pipeline. Whether I use Claude, GPT, or Gemini, the engine is structurally forced to write clean, type-safe code that matches our design standards, cutting debugging time significantly.
+Why did I build this repository?
+To prove that production-grade code speed doesn't come from typing prompts into a browser—it comes from building cross-engine context guardrails. By engineering files like .clauderules, .gptrules, .geminirules, and .github/copilot-instructions.md to reference a single set of team guidelines, I've created an architecture-agnostic pipeline. Whether I use Claude, GPT, Gemini, or Copilot, the engine is structurally forced to write clean, type-safe code that matches our design standards, cutting debugging time significantly.
