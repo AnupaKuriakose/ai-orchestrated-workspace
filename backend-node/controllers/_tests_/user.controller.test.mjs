@@ -5,7 +5,7 @@ import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 
-const controllerUrl = new URL('./user.controller.ts', import.meta.url);
+const controllerUrl = new URL('../user.controller.ts', import.meta.url);
 const controllerPath = fileURLToPath(controllerUrl);
 const controllerDirectory = dirname(controllerPath);
 const controllerRequire = createRequire(controllerUrl);
